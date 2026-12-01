@@ -1,0 +1,19 @@
+name: Validate Workspace
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check core files and PWA template
+        run: |
+          test -f CLAUDE.md
+          test -f templates/pwa/index.html
+          test -f templates/pwa/manifest.webmanifest
+          test -f templates/pwa/sw.js
+          node -e "JSON.parse(require('fs').readFileSync('templates/pwa/manifest.webmanifest', 'utf8'))"

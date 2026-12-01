@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>PWA Template</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>PWA Template</h1>
+      <span id="net-status" class="badge">Checking...</span>
+    </header>
+    <section class="app__card">
+      <p>Базовый шаблон прогрессивного веб-приложения готов к развитию.</p>
+      <button id="ping-btn" type="button">Проверить работу</button>
+      <p id="output" class="muted"></p>
+    </section>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
